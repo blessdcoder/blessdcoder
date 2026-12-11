@@ -1,4 +1,6 @@
-# Emmanuel Adanu
+# Hello, I am Emmanuel Adanu 👋
+
+**IT Support • Microsoft 365 & Windows Admin • Networking • Cloud Security**
 
 IT support professional building toward cloud engineering and security. Based in Lagos, Nigeria.
 
